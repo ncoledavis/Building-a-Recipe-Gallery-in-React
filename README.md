@@ -1,13 +1,14 @@
 # Recipe Gallery
 
-A React + Vite application that displays a recipe gallery.
+A React application that displays a collection of recipes in a responsive card-based grid layout. Each recipe card shows an image, the dish title, and a list of ingredients. Built with React and Vite.
+https://youtu.be/IilFPJkyJs8
+## Features
 
-## Changes
+- Displays six recipes with images sourced from Unsplash
+- Each card lists the key ingredients for the dish
+- Responsive grid layout that adapts to different screen sizes
 
-- Removed the default Vite/React "Get Started" landing page (hero image, counter button, docs/social links).
-- The app now loads directly into the Recipe Gallery as the main page.
-
-## Development
+## Getting Started
 
 ```bash
 npm install
